@@ -194,3 +194,6 @@ highScore보다 현재 Score가 더 높다면, highScore를 바꾸고 score.txt 
     
 ## 시연 이미지
 ![image](https://github.com/ToasT1ng/Game/blob/master/img/tetris.gif)
+
+## 참고 링크
+이 프로젝트는 [Tetromino](http://inventwithpython.com/pygame/downloads/) 를 기반으로 진행되었다.
