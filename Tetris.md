@@ -153,13 +153,13 @@ def getHighScore():
 ~~~
 ~~~python
 while True: # game loop
-        if random.randint(0, 1) == 0:
-            sound = pygame.mixer.music.load('tetrisb.mid')
-        else:
-            sound = pygame.mixer.music.load('tetrisc.mid')
-        pygame.mixer.music.play(-1, 0.0)
-        initialHigh = getHighScore()
-        runGame(initialHigh)
+    if random.randint(0, 1) == 0:
+        sound = pygame.mixer.music.load('tetrisb.mid')
+    else:
+        sound = pygame.mixer.music.load('tetrisc.mid')
+    pygame.mixer.music.play(-1, 0.0)
+    initialHigh = getHighScore()
+    runGame(initialHigh)
 ~~~
 while True문 일부를 가져온 것이다. 게임을 시작할 때 파일에 저장되어있는 highScore를 불러온다.
 
@@ -182,12 +182,12 @@ if time.time() - lastFallTime > fallFreq:
         level, fallFreq = calculateLevelAndFallFreq(score)
         fallingPiece = None
 
-        else:
-        # piece did not land, just move the piece down
-            fallingPiece['y'] += 1
-            lastFallTime = time.time()
+    else:
+    # piece did not land, just move the piece down
+        fallingPiece['y'] += 1
+        lastFallTime = time.time()
 
-        saveHighScore(highScore)
+saveHighScore(highScore)
 ~~~
     
 highScore보다 현재 Score가 더 높다면, highScore를 바꾸고 score.txt 파일에 덮어쓰기 해준다.
